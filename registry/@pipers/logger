@@ -1,7 +1,7 @@
 {
   "name": "@pipers/logger",
   "dist-tags": {
-    "latest": "0.72.2"
+    "latest": "0.72.3"
   },
   "versions": {
     "0.62.0": {
@@ -484,6 +484,19 @@
         "tarball": "https://npm.iinfinity.io/-/@pipers/logger-0.72.2.tgz",
         "integrity": "sha512-3bDKbPhzGq1YcYViGJPqetKk9PGyJYV5ge9MeRf+ymE5r2nV9MOu9sC+ecdbvve/s1YqecGeIe5Eoj738ociFA=="
       }
+    },
+    "0.72.3": {
+      "name": "@pipers/logger",
+      "version": "0.72.3",
+      "description": "Logger for pipers framework.",
+      "dependencies": {
+        "@pipers/toolkit": "0.72.3"
+      },
+      "time": "2026-11-17T01:39:48.885Z",
+      "dist": {
+        "tarball": "https://npm.iinfinity.io/-/@pipers/logger-0.72.3.tgz",
+        "integrity": "sha512-3WSPpzNJIo/uLW91uyV1YDduEsyKOGXad9ShBqlsI0nvwtiChsVhbdVMrNSz7llHA6SF0ougjmoA0TKWj7IxNw=="
+      }
     }
   },
   "time": {
@@ -524,7 +537,8 @@
     "0.72.0": "2026-11-10T17:54:16.494Z",
     "0.72.1": "2026-11-10T19:52:07.249Z",
     "0.72.2": "2026-11-10T20:31:03.852Z",
+    "0.72.3": "2026-11-17T01:39:48.885Z",
     "created": "2026-08-28T17:13:43.799Z",
-    "modified": "2026-11-10T20:31:03.852Z"
+    "modified": "2026-11-17T01:39:48.885Z"
   }
 }
