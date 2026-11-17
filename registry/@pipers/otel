@@ -15,7 +15,7 @@
       "time": "2026-08-28T17:13:45.473Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.62.0.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-21/cYuFPF4M6sBkc2j7Cv5afk6ghz7qh6ZV/QcnEyTiPtnblW46PYyP5DGE0xLWd5RWsIPnTKI2LsNcSEEhtmQ=="
       }
     },
     "0.62.1": {
@@ -29,7 +29,7 @@
       "time": "2026-08-28T17:13:45.473Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.62.1.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-93JAw2VzHzY1v1bsNydU+JPdISM37v4JUTimdw6ifIrSEvLilAaSW5YZ70M6Qn2qWcS54td6F6ZR0u+GyhvHVA=="
       }
     },
     "0.62.2": {
@@ -43,7 +43,7 @@
       "time": "2026-08-28T18:17:18.803Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.62.2.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-xeN4qeqQHq0KUj7E/R+VvTzw/2FcgpSSWBUSQtGcPgCZYkh7ck0f6hvLiCGAtKAmdCIm9sCAb14o7o6vWs9kzw=="
       }
     },
     "0.62.3": {
@@ -57,7 +57,7 @@
       "time": "2026-08-28T18:50:31.311Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.62.3.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-gX2I8URgJ/5XAtsy5WUJE20hjWSh9bKCQYR65zaGPh4r4muznkvABOW/q0Bc/2mvs7nx65nf/CuyWJQ8yUwWXQ=="
       }
     },
     "0.62.4": {
@@ -71,7 +71,7 @@
       "time": "2026-08-28T19:02:02.575Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.62.4.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-AyjDiqKFPBUNLXYHBnAR2t+jdNPXSSV1fs9IgD0s0ClL4clvhDQ6TGoO/TpqaE1omLWkaVriCy2mLTCYtHh+GA=="
       }
     },
     "0.63.0": {
@@ -85,7 +85,7 @@
       "time": "2026-09-26T18:10:46.384Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.63.0.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-QFCbC7vsGPZKq9TuIdxemYyWbtMMQbhxOOJpFL5If/yU4ACmc01eAb1/ImdXw8nsTjbeM8NAyGEkhwrNP7tEaw=="
       }
     },
     "0.64.0": {
@@ -99,7 +99,7 @@
       "time": "2026-09-27T20:24:38.666Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.64.0.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-fA878eKheDg14vXYJgSbhjnk6BdsTNObcfvtAYrqv0/WEil/NUpn5KCH7mJufUAPFrdmEm7Vg65NlUdpxaQFqA=="
       }
     },
     "0.64.1": {
@@ -113,7 +113,7 @@
       "time": "2026-09-28T18:55:52.349Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.64.1.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-lBKXldRGskrkHcqoJkvkw8Fm4IJNi+wqLiboy8ZSheAIXJfCW2Coz88inkfEi6rZYXQNOLPgheNI7cJfe3KDqw=="
       }
     },
     "0.65.0": {
@@ -127,7 +127,7 @@
       "time": "2026-09-28T18:59:17.504Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.65.0.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-dHmwUuoz0nMdU6HJuEo6q7CfZBHT9j+PoWQ5Ooon21mUVO+fEyJyYiYuPKDi34lrsTC7s0f944wBqErRrHbMRw=="
       }
     },
     "0.66.0": {
@@ -141,7 +141,7 @@
       "time": "2026-10-02T19:38:18.385Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.66.0.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-6Im9vans4w9hdHoiNsVtM4iVOuvSpwzHELYyxBrmmw1GUZpMIqUh9WBysm2Ic6EK/NYPVJyb/WjIWzu345cmWw=="
       }
     },
     "0.66.1": {
@@ -155,7 +155,7 @@
       "time": "2026-10-02T20:17:50.255Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.66.1.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-DgqVs5zNhGz8h9IIlsnbOF533DUYExbV92Cs0ItF2WhE24fQmvhP6Q+228AyIjj0Zpvt9A1bySTt0yfeBo0asg=="
       }
     },
     "0.67.0": {
@@ -169,7 +169,7 @@
       "time": "2026-10-03T04:07:42.830Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.67.0.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-tE+VHy3J7JGfoxkl6Xf69scieGwfeaZaWePiJF3QAKvdreOOem4M+t/AGcqMMKpPQRS/PFHr6UeKbjuRJs8TrQ=="
       }
     },
     "0.67.1": {
@@ -183,7 +183,7 @@
       "time": "2026-10-03T04:20:19.916Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.67.1.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-QkpvK+v3Bel2Zb5bACUs7+o0keg5ZsYoqTejV51hdiBDyGuXpb5V9ToypQj8ID9lF/wtH01AenSjB/XzyQ8Ibg=="
       }
     },
     "0.67.2": {
@@ -197,7 +197,7 @@
       "time": "2026-10-03T04:41:00.659Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.67.2.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-+7P/9NvJfPBtbQWFOxl2dfsd8vWpG7woF4oKwHRdfzswNodAWdKeabmnjbyDTw0O6LqFVkVDiTdp294cgFnetA=="
       }
     },
     "0.67.3": {
@@ -211,7 +211,7 @@
       "time": "2026-10-03T05:59:26.750Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.67.3.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-zLbIqNUHLxXtUwX6pvZvPTmtIH3S0GKAuvxhJM8+Te07yj9AnythfVMIeXqiSviHPCbGoG9TwQFmIRY2yylYaQ=="
       }
     },
     "0.68.0": {
@@ -225,7 +225,7 @@
       "time": "2026-10-09T19:34:29.696Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.68.0.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-kXpvw0ZWZsCUBB7qeY5Qh7oLmbxjAxx3s4V17O+x1mKSXYkswYxJazXzryBTL6TZ1K/lKLAoe/ytCbpTPmwg2Q=="
       }
     },
     "0.68.2": {
@@ -239,7 +239,7 @@
       "time": "2026-10-10T07:23:03.815Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.68.2.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-J1W8fAzzxC0OOEA5VW/EeKPQv4IIPnqQnODcKQ7gMNbmgWfpfGWu6B1qYbBPY5SgTB9S/PyijkZgKrtFFqx8Ww=="
       }
     },
     "0.69.0": {
@@ -253,7 +253,7 @@
       "time": "2026-10-10T09:23:27.219Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.0.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-TNOHUht8wFOaIAeHMLnLMHeh/Z9U0QqhMgdmbUaCHw5c3NaDO/EL9bgFzAM1nuiIpk+/tWIKNJNgi+fIAWhNiw=="
       }
     },
     "0.69.1": {
@@ -267,7 +267,7 @@
       "time": "2026-10-10T12:17:12.734Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.1.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-+g+2uhqmVEzo2k5Q9DyxjvMQsfXZ8BjMwKy+oL+jqmUgZJj7ilCNo4bdV4rn7vhAkW9Sr1nm9Jh5gvbGRQEQug=="
       }
     },
     "0.69.2": {
@@ -281,7 +281,7 @@
       "time": "2026-10-11T19:55:22.314Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.2.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-1uqrHIDuaeryVgmlO5nTYoIJUPzLU4s1zALIcJ96a6APH6utN9CyjPYXGa98B2MESfpubr29oKGpJ0BX+OKcIQ=="
       }
     },
     "0.69.3": {
@@ -295,7 +295,7 @@
       "time": "2026-10-12T11:14:55.578Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.3.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-YSEPgiCOWa5EeRowj/uMXJWX3bWwwXNQNISGZFZZzd98UDbV5d86RYXbGwt+HQ8gr97YYwcdzyPj+QSDN65sGw=="
       }
     },
     "0.69.4": {
@@ -309,7 +309,7 @@
       "time": "2026-10-12T17:40:12.685Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.4.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-BrATo5dxkV1xFn9U6oKL8MXbR4HBrxOps3EQpM172BqmH3ic7MIrUrSrDkhxjFVN5ClyzFjgvITyb3Whv2aeCA=="
       }
     },
     "0.69.5": {
@@ -323,7 +323,7 @@
       "time": "2026-10-12T19:56:11.736Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.5.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-E3JZhOhw7HmJBcy7ip2j7yVJ+sLEQUop8BzYN/iBUGZ//kpywSDqE87a23mdzImFVlfUtHFOoGFswUB5Yz2SCA=="
       }
     },
     "0.69.6": {
@@ -337,7 +337,7 @@
       "time": "2026-10-13T10:30:35.089Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.6.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-XpROVM2/X6TOaHo8LMRBvUTSkalGaYE8BMjYFAis4+11Cdf25sK8+LvhrN6jXcNz+/HrDRBqY+7hqyOT1YNxTA=="
       }
     },
     "0.69.7": {
@@ -351,7 +351,7 @@
       "time": "2026-10-13T11:28:47.065Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.7.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-mpNjHKGpwsEW19RhnjjFiZ9IlJF8pz/o94pml5cSLpiHcbgay/gqQyLKv4klhkpUJdls/L2wAVCbnfIj18Cpfg=="
       }
     },
     "0.69.8": {
@@ -365,7 +365,7 @@
       "time": "2026-10-13T12:24:47.440Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.8.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-8iyztY8BFr9eQxNLTVD5sOblFE/QEktMAwiCtdrjd078Jwd8BB8nn1ou7nZExuPOX0HDTfXqgKGNLrMVy9mCfw=="
       }
     },
     "0.69.9": {
@@ -379,7 +379,7 @@
       "time": "2026-10-13T13:08:09.077Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.9.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-m3zkM7MdD/9OHNk9FrScMcb73sRKVQEfj2MR+s3jNiGd4D4jDaU+fhYJyWouIJa3aPXYSxSQqlTBS32svHwzGg=="
       }
     },
     "0.69.10": {
@@ -393,7 +393,7 @@
       "time": "2026-10-13T17:59:03.345Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.10.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-lJTuUr0G3RgyQAwYyCpCEon3u/e5X25sTRITWdb85DsZv3GnhDvM/jDyuf5wUkZoF82d56kPuOXYFL+9aKj/IA=="
       }
     },
     "0.69.11": {
@@ -407,7 +407,7 @@
       "time": "2026-10-13T19:11:13.718Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.11.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-X25yn2KIZ/6nOTXOXpUKGmKaLabv1h5L5OtMxUBcG7RzROXVed0gyStjkeGr6pmq9vwZF4bFCzHUcq3uhmzoRQ=="
       }
     },
     "0.69.12": {
@@ -421,7 +421,7 @@
       "time": "2026-10-13T19:39:17.360Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.12.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-FCgQKU84LuLXnSCde1C2SS5+cddqn29vvUBSadA2JopPLcT99XY8+qzvtOhrGnOUg25UOprWbe17BWh79TjPdw=="
       }
     },
     "0.69.13": {
@@ -435,7 +435,7 @@
       "time": "2026-10-14T01:55:23.385Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.13.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-/91Pk/BsKqxnsXlusfWuxTLr/mVdO/3I0uzyylXvYJIjA0TfRbY3P8qLj0n0mJMdGejdqKxw6ms7nzixzN7wVg=="
       }
     },
     "0.69.14": {
@@ -449,7 +449,7 @@
       "time": "2026-10-15T12:36:07.139Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.69.14.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-Mgpv3rdP0snXBy7tLiKoV69kDyffF86J5jG2aV/f4nsTbhmoy5QgMiRvjWjtviOIIejAeE386sLr6Y5bnz5WzA=="
       }
     },
     "0.70.0": {
@@ -463,7 +463,7 @@
       "time": "2026-10-22T15:53:43.056Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.70.0.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-ERgppmuVY9S0vF47jYU6uB9iZHX7uFT7xMH4o2J+UfJYwBgDwoQurlrg2GDBrz/bwdJXJNeimb3ui7GcXQavhA=="
       }
     },
     "0.71.0": {
@@ -477,7 +477,7 @@
       "time": "2026-10-24T18:34:04.363Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.71.0.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-6mSAOFje9FR3y+BwZuD9hbIaPSgxsZWtW/RLtvrtAaXCQXwJAP6n1jrkJfnQXPsrL/UD8yS1m4GeWRi4m0MDWw=="
       }
     },
     "0.72.0": {
@@ -491,7 +491,7 @@
       "time": "2026-11-10T17:54:18.100Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.72.0.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-nhBIu85kuOPXNu5JGgmAfUiUejKAc1HyWwvsafoCCwu9UJwOdtfDY5Oi6P2H4ksQbMeL+z7/xRsK+y04JUmzHw=="
       }
     },
     "0.72.1": {
@@ -505,7 +505,7 @@
       "time": "2026-11-10T19:52:09.576Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.72.1.tgz",
-        "integrity": "sha512-3lWktMp9EjqTTvuVx4hK/dQllicrnrC/K2B9HU/ncUpW9qMqvJ2gWlNR36uwekI/rBFL2n2Ep0yrmgkc3YRUdw=="
+        "integrity": "sha512-073GSkVNN/3I9z2ydGRVmHxc3n/L4rmmbkFUphB9+PFK4Jo6ioakyoyY2CZHBdT8HuQg42QAS19UiYrN9+2ZAg=="
       }
     },
     "0.72.2": {

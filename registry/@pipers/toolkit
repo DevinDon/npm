@@ -23,7 +23,7 @@
       "time": "2026-08-28T17:13:41.722Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.62.0.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-Nob5JVvOvXxhXcWWIA7UAZp4SeZUX+8L9kdChmryF7fJ18yewhjoM0DJAsLOskE2NuaLifljrciXA8IqGJhZdw=="
       }
     },
     "0.62.1": {
@@ -45,7 +45,7 @@
       "time": "2026-08-28T17:13:41.722Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.62.1.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-6Pq2MeF4zYLP/56pF0BwwOVBiwnLdt+hgo+3ev8cUG+0DT1Z4vkS3d+flWG6DGPjEiV0px6BWJaa4qeXPHRjvg=="
       }
     },
     "0.62.2": {
@@ -67,7 +67,7 @@
       "time": "2026-08-28T18:17:14.950Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.62.2.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-RvGQVTU7L1z9D6X0dUebGQkUDkMXz1JOwn8yUQXbwxtKlIuOsbvnzcMivfavJJuggl7dCIimHO2pV+0AZx38wA=="
       }
     },
     "0.62.3": {
@@ -89,7 +89,7 @@
       "time": "2026-08-28T18:50:27.066Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.62.3.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-qyWAT81UWlEW+Ooo5ImkgqyqLfMBT0c4RyGeiQaYYOSy7mOTKVqLsfrFN2Y5HRifmXBSspwAtPHui5mhydHT4Q=="
       }
     },
     "0.62.4": {
@@ -111,7 +111,7 @@
       "time": "2026-08-28T19:01:58.451Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.62.4.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-7QuapZTl3VnyXbvP8qLpkSIYl26Xr5UzPhlnTnSn46VReHiD1JJOhKXrVVhkiR2I/zhko6DtqzqmGBvimzTd5w=="
       }
     },
     "0.63.0": {
@@ -133,7 +133,7 @@
       "time": "2026-09-26T18:10:42.163Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.63.0.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-1SckoqJShnFyiT+EtefjmdnMpg8DelJbKoW0INGtgmol7djvQRD4ItEyt7qTp+19TvlPn+pvh+9QrmgLNh8twQ=="
       }
     },
     "0.64.0": {
@@ -155,7 +155,7 @@
       "time": "2026-09-27T20:24:34.204Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.64.0.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-LKG0Eb+fuw9sBMnOUY4IVQXINDaObIqGNWTtBSohGYTodKWjb0UdaaB3dzrhyigkSrSrDwB6VeEoZ/Noefh10w=="
       }
     },
     "0.64.1": {
@@ -177,7 +177,7 @@
       "time": "2026-09-28T18:55:47.916Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.64.1.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-DmlYgXLfrcmVZGnbuip/jM6pDmbl2yvkpzzrmOpyKu5x9GK10rhRc2eU9jc47whoGyWoUFhXGEa4BZ8UZ1PtPQ=="
       }
     },
     "0.65.0": {
@@ -199,7 +199,7 @@
       "time": "2026-09-28T18:59:12.931Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.65.0.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-azxM47feS6vRZhTB5yUzLWVP65miPtqIvWGwTLVCJYdCaEmIpCwMEM0EYGtLAoLYeKzgHW/DUi9N/xcthr7HOw=="
       }
     },
     "0.66.0": {
@@ -221,7 +221,7 @@
       "time": "2026-10-02T19:38:13.019Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.66.0.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-AbRVRiUpUODgL19mWutDFvZ+ARJ8fewQQLDE6E7YI2Wl7lNGNSXpHQKkemZfxNzQKZ+HPbyTCyHFog6wVPVGBQ=="
       }
     },
     "0.66.1": {
@@ -243,7 +243,7 @@
       "time": "2026-10-02T20:17:46.377Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.66.1.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-desKx2OLFtyAessWHZkYbMSITxNPBsgVOm6YIp19ex72cFYVQcEyNC+pO9PN2HjOwadocNBAKnXmgTWHgfMZdg=="
       }
     },
     "0.67.0": {
@@ -265,7 +265,7 @@
       "time": "2026-10-03T04:07:38.652Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.67.0.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-1rf0Fqme1/lO5/01ZqTlO1PrO4Q3Cz6qleeHLl0CdNR986YUn3sEAbORzxlQTsFrvWoVCaBtfNge2fC59ZN05g=="
       }
     },
     "0.67.1": {
@@ -287,7 +287,7 @@
       "time": "2026-10-03T04:20:16.710Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.67.1.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-w2qCHPSkoibkafeHitNuNG3oTCEBfWH56XPJzf/42HiDcR4YZ2WlMUCNcPvM5ezDufRBPACvqbaastU6uvzmaQ=="
       }
     },
     "0.67.2": {
@@ -309,7 +309,7 @@
       "time": "2026-10-03T04:40:55.943Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.67.2.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-RLHBoLK4c9nVB0CWCYkPLf4xGug38izd4nApyjkiJQ/F/r0OZEfnJCq5qyp0iAmQHh3suTwmTD4NsvCIRKFXPA=="
       }
     },
     "0.67.3": {
@@ -331,7 +331,7 @@
       "time": "2026-10-03T05:59:21.978Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.67.3.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-oOclrOkCoFJoUoWDV25K/r0XMeTpglibQX0dvTX/595reB8E9AmDaTjCrFAAv5S3k4l/BlPQo2eAT+dH2PMWAw=="
       }
     },
     "0.68.0": {
@@ -353,7 +353,7 @@
       "time": "2026-10-09T19:34:24.713Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.68.0.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-foWzkM3N+QmOvq0/j/AG4kmArdwDP/jVkDDd1fBT4C5UlL17r9pD6yJSBIcLsvHzbpqoGIoGQcfzlI+BhO7Gbw=="
       }
     },
     "0.68.2": {
@@ -375,7 +375,7 @@
       "time": "2026-10-10T07:22:59.506Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.68.2.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-A3FiEVuDQBR9TEnq2BBDK5EnKSwEoOEJt8c3PgirJMce7AUbifgzEGhQo3pl2EAIJIaeO2nXOzRdWb8N4nn9XQ=="
       }
     },
     "0.69.0": {
@@ -397,7 +397,7 @@
       "time": "2026-10-10T09:23:23.334Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.0.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-nzXRvXsWQvaNC8FkW6p9m/ykm2D1TsPOHOyBTr7mF0EokoeX5vGPuHf5t2MManlbeNqn2z00mgMLNJ+sSdu/LQ=="
       }
     },
     "0.69.1": {
@@ -419,7 +419,7 @@
       "time": "2026-10-10T12:17:08.276Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.1.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-sl9MFEeUzukHeAB+q8XNAXsHRnNTed7du5SnO0nJlnPlDRUdwcAAdQLIy/VVTW7TyXMAqrTqrPjf837/whyN1A=="
       }
     },
     "0.69.2": {
@@ -441,7 +441,7 @@
       "time": "2026-10-11T19:55:18.463Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.2.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-tzCieHFX8XI9GG6jbgt+VIZjAJclwHjHyb+AqtCsl8L01HXLjOQDpOv1r53QY1c1bjuL5cZ7dSTvM1NvrT3dwQ=="
       }
     },
     "0.69.3": {
@@ -463,7 +463,7 @@
       "time": "2026-10-12T11:14:50.502Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.3.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-stMPz8uGIb23HUclQttLE95ElxzgEWBFWY3bCFZGKym6MlRWIxcEEX34SiiIPhEeluww2U9p+zik9+Dl73uLRA=="
       }
     },
     "0.69.4": {
@@ -485,7 +485,7 @@
       "time": "2026-10-12T17:40:07.477Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.4.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-n63Ng/9rinMQTD/tirq2gNUR75gqT9baxnNxIQruL8CIabwM6TAxuneSzmGS2rc+8kqygFv+Qj9nV0KyGFCAtQ=="
       }
     },
     "0.69.5": {
@@ -507,7 +507,7 @@
       "time": "2026-10-12T19:56:06.865Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.5.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-Ov4VKGcmqwTmpXsXWNjxRoPrmq2fKUSpJTvF9QVXC1pr2UFnBaSTokYqU8EKRhJjXYC0tNfHeXDcygb6FEkhKg=="
       }
     },
     "0.69.6": {
@@ -529,7 +529,7 @@
       "time": "2026-10-13T10:30:30.632Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.6.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-1iL4+YnKYGuO7t3tzoRNJ1BRP9J1plQb7ywhOuof5ijrBlkU8NpsZBdSUxSiad0Ty1Md/R+yAC54Je5kgrnpQQ=="
       }
     },
     "0.69.7": {
@@ -551,7 +551,7 @@
       "time": "2026-10-13T11:28:42.379Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.7.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-mqrg/MUjtDoGaLQQOGAYgYsRAahZ/m8p56Z0kGhL/zfA2eTkZyKtJmB2vj95yd23WpTFA8puqVSrzZhW7gYwUw=="
       }
     },
     "0.69.8": {
@@ -573,7 +573,7 @@
       "time": "2026-10-13T12:24:40.924Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.8.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-u+ie/XkTVn4+96rsS1BRwSFEK0mB0LLAxIHQFEb2XSnF8R4hDFr8YYwiAyXsvd82nxhEhGr89MBHRqBQVcq6fg=="
       }
     },
     "0.69.9": {
@@ -595,7 +595,7 @@
       "time": "2026-10-13T13:08:04.519Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.9.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-LMQzAsHrOcas8y3O2DKiDEhP7SQmaSpdeftr8UuPm2vEHWnAZkOotOwtOdYt+qS7bWaRwDLhuv+JFs/NxcYEiw=="
       }
     },
     "0.69.10": {
@@ -617,7 +617,7 @@
       "time": "2026-10-13T17:58:59.470Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.10.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-+GGs9KChvzkzyx6+fNyD+bCjBop8NUVF00xb6KJ7QiEtE0qgeWPLIUOikq6nSioiTV234GTxql4kSCsaf1Z2oA=="
       }
     },
     "0.69.11": {
@@ -639,7 +639,7 @@
       "time": "2026-10-13T19:11:09.176Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.11.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-LkJv7Mka3JA2iDaE9OYtlmtO7+2kxDcVRAenmNLAdhzhJwdmTZzmMGAX3DvSS1BUB9nsIICPzQDShd+VWBMOxg=="
       }
     },
     "0.69.12": {
@@ -661,7 +661,7 @@
       "time": "2026-10-13T19:39:12.450Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.12.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-0m0B32YjRegRPzbf4gZuyzMRsP7S/9hKoimy+STTADu1Cwzdc0UTCAu7sp1+nGIL1xhuhnIWKPXVNpf+SwccXQ=="
       }
     },
     "0.69.13": {
@@ -683,7 +683,7 @@
       "time": "2026-10-14T01:55:18.736Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.13.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-jzCsknFmoCNm1p5isqixIkYnqydXRbVKq1+kd4j75rO6ktZiK9Xiic9lp5n1oGnLxrVH32o6A5coFUaxF16BQQ=="
       }
     },
     "0.69.14": {
@@ -705,7 +705,7 @@
       "time": "2026-10-15T12:36:03.262Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.69.14.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-QDTMqJ4sIS8TQbmpw6hHSxvR4Wf6nQ9V6l3HqkL0fE7ro8wvceGPBuIBUyOpBqPd2MU7FWxdlxqyS8eMx/Yseg=="
       }
     },
     "0.70.0": {
@@ -727,7 +727,7 @@
       "time": "2026-10-22T15:53:39.437Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.70.0.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-Dw/s2tiNrDtJ4xX/nQSk1OuocGE8KK0PoNrZpeIa+XzhOUXBoas/+WTNiLiAGAfC2u0bbMNgUNFARLrPHMvTrA=="
       }
     },
     "0.71.0": {
@@ -749,7 +749,7 @@
       "time": "2026-10-24T18:33:59.824Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.71.0.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-BFPkQsHUbYXuY4uRPKyMlICIb88SyoH6QP0+LHas9D69CqZBHpLEqw0jG86nHY8HNYd7tqahUeZHyaO8Xw0IMA=="
       }
     },
     "0.72.0": {
@@ -771,7 +771,7 @@
       "time": "2026-11-10T17:54:14.392Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.72.0.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-GTlpcda7BF+5/ZK1af9rZtNZEU0q0PnAReXaom/SNiKUxl5KgVzzIUWny84dPkkvHDtt8GZpzW7rTw/aiXL46g=="
       }
     },
     "0.72.1": {
@@ -793,7 +793,7 @@
       "time": "2026-11-10T19:52:04.264Z",
       "dist": {
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.72.1.tgz",
-        "integrity": "sha512-Kh2SR5R+yS4iXcKlgqTX8s4CSrqY/w8wvuoFhX1+Ps+1JQaR66S5Mcpsy43O4TA3q+ZGY2pVUaN2s2MS3h1ODA=="
+        "integrity": "sha512-IaLBHCRWIOcWo4AkY3RGpzzWqDUtNLHhH16ipTUP4sevViiy94QznyUi/vC4y5PBiCuLqrS6ppw/BHo4lvT/cA=="
       }
     },
     "0.72.2": {
