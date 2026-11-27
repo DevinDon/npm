@@ -1,7 +1,7 @@
 {
   "name": "@pipers/otel",
   "dist-tags": {
-    "latest": "0.83.0"
+    "latest": "0.84.0"
   },
   "versions": {
     "0.62.0": {
@@ -563,6 +563,20 @@
         "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.83.0.tgz",
         "integrity": "sha512-AWYHRXpRsVnzF5DaFzbsgVR4hTXK2P6nlv4g3fbzzJ3XRDnnRjR/hK4fPCMMUzpB72thmA3PNub2M3kCF+vyWg=="
       }
+    },
+    "0.84.0": {
+      "name": "@pipers/otel",
+      "version": "0.84.0",
+      "description": "OpenTelemetry integration for pipers framework.",
+      "dependencies": {
+        "@opentelemetry/api": "1.9.0",
+        "@pipers/core": "0.84.0"
+      },
+      "time": "2026-11-27T21:02:41.614Z",
+      "dist": {
+        "tarball": "https://npm.iinfinity.io/-/@pipers/otel-0.84.0.tgz",
+        "integrity": "sha512-DEeCfjC9GLJbV+36LZbFeY3WPeVfkPbMt7QznOGDYcoAIyhenhN1VNuX3cD1w7XoYhYPd+lr+vIX7kSUq5wHnQ=="
+      }
     }
   },
   "time": {
@@ -606,7 +620,8 @@
     "0.72.3": "2026-11-17T01:39:51.122Z",
     "0.82.0": "2026-11-27T18:26:32.215Z",
     "0.83.0": "2026-11-27T19:19:17.398Z",
+    "0.84.0": "2026-11-27T21:02:41.614Z",
     "created": "2026-08-28T17:13:45.473Z",
-    "modified": "2026-11-27T19:19:17.398Z"
+    "modified": "2026-11-27T21:02:41.614Z"
   }
 }

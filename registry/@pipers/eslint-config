@@ -1,7 +1,7 @@
 {
   "name": "@pipers/eslint-config",
   "dist-tags": {
-    "latest": "0.83.0"
+    "latest": "0.84.0"
   },
   "versions": {
     "0.62.0": {
@@ -723,6 +723,24 @@
         "tarball": "https://npm.iinfinity.io/-/@pipers/eslint-config-0.83.0.tgz",
         "integrity": "sha512-CJmYZhvp/xEigDhBaI4ZOz2rWw4kCQnNkR2Mq3bcDZMIU1pByyrT2gilzCNak+j2EIxB7EwYTaMaGXAcBdafkQ=="
       }
+    },
+    "0.84.0": {
+      "name": "@pipers/eslint-config",
+      "version": "0.84.0",
+      "description": "ESLint Rules for pipers framework.",
+      "dependencies": {
+        "@stylistic/eslint-plugin": "5.10.0",
+        "@typescript-eslint/parser": "8.67.0",
+        "eslint": "10.8.1",
+        "eslint-import-resolver-typescript": "4.4.5",
+        "eslint-plugin-import-x": "4.17.1",
+        "typescript-eslint": "8.67.0"
+      },
+      "time": "2026-11-27T21:02:34.691Z",
+      "dist": {
+        "tarball": "https://npm.iinfinity.io/-/@pipers/eslint-config-0.84.0.tgz",
+        "integrity": "sha512-CSfOFNdfZSFFNULxO8Q48naKaSmzKRHsCmkF43IH2LjUupQcup1lZb0d9lueEoXH/6TkkrvF77UOOyes21CqBw=="
+      }
     }
   },
   "time": {
@@ -766,7 +784,8 @@
     "0.72.3": "2026-11-17T01:39:45.130Z",
     "0.82.0": "2026-11-27T18:26:25.409Z",
     "0.83.0": "2026-11-27T19:19:10.718Z",
+    "0.84.0": "2026-11-27T21:02:34.691Z",
     "created": "2026-08-28T17:13:41.022Z",
-    "modified": "2026-11-27T19:19:10.718Z"
+    "modified": "2026-11-27T21:02:34.691Z"
   }
 }
