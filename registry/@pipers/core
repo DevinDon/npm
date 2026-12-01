@@ -1,7 +1,7 @@
 {
   "name": "@pipers/core",
   "dist-tags": {
-    "latest": "0.90.0"
+    "latest": "0.92.0"
   },
   "versions": {
     "0.62.0": {
@@ -634,6 +634,22 @@
         "tarball": "https://npm.iinfinity.io/-/@pipers/core-0.90.0.tgz",
         "integrity": "sha512-3SpY4zqCC+hNhjqjceqzXZD97x1BDpEqpnEDvo2JDKhwJVw1MfzKHo0iG3ev9aqEg1wo8Widhe+zJ5ISlU7deA=="
       }
+    },
+    "0.92.0": {
+      "name": "@pipers/core",
+      "version": "0.92.0",
+      "description": "A TypeScript backend framework, with pipeline mode.",
+      "license": "Apache-2.0",
+      "dependencies": {
+        "@pipers/logger": "0.92.0",
+        "@pipers/toolkit": "0.92.0"
+      },
+      "peerDependencies": {},
+      "time": "2026-12-01T22:15:29.853Z",
+      "dist": {
+        "tarball": "https://npm.iinfinity.io/-/@pipers/core-0.92.0.tgz",
+        "integrity": "sha512-jElC1t9yQfb9HLmtIbfL0kVk46+vALyog7H106XTLd2xR8erLKEPfcBDCQ0vCxCZR9Sk5XtUcSNMeNt/X1r3bQ=="
+      }
     }
   },
   "time": {
@@ -679,7 +695,8 @@
     "0.83.0": "2026-11-27T19:19:16.674Z",
     "0.84.0": "2026-11-27T21:02:40.887Z",
     "0.90.0": "2026-12-01T19:45:47.902Z",
+    "0.92.0": "2026-12-01T22:15:29.853Z",
     "created": "2026-08-28T17:13:44.997Z",
-    "modified": "2026-12-01T19:45:47.902Z"
+    "modified": "2026-12-01T22:15:29.853Z"
   }
 }
