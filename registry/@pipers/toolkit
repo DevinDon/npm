@@ -1,7 +1,7 @@
 {
   "name": "@pipers/toolkit",
   "dist-tags": {
-    "latest": "0.92.0"
+    "latest": "0.92.1"
   },
   "versions": {
     "0.62.0": {
@@ -956,6 +956,30 @@
         "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.92.0.tgz",
         "integrity": "sha512-ZpWo5kVk/j+tO68gvb9D9rc3ryjJ3XJkYC20eSGX7W7LS6IsyveFneIEE+R+1wFP0o6QVjgSIW28dpcI2mH+KA=="
       }
+    },
+    "0.92.1": {
+      "name": "@pipers/toolkit",
+      "version": "0.92.1",
+      "description": "Toolkit for pipers framework.",
+      "license": "Apache-2.0",
+      "dependencies": {
+        "@types/fs-extra": "11.0.4",
+        "cbor-x": "1.6.9",
+        "cron-parser": "5.10.0",
+        "destr": "2.0.5",
+        "fs-extra": "11.4.0",
+        "globby": "16.2.3",
+        "mime-lite": "1.0.3",
+        "minimatch": "10.2.6",
+        "type-fest": "5.8.0",
+        "yaml": "2.9.0"
+      },
+      "peerDependencies": {},
+      "time": "2026-12-02T01:45:41.842Z",
+      "dist": {
+        "tarball": "https://npm.iinfinity.io/-/@pipers/toolkit-0.92.1.tgz",
+        "integrity": "sha512-ox7tVnUk9PRyxLjUXP8RORogf3cTbtfs5TPf4Y6CYmIT8f6xh6syIuMwcdopuK93MrnB+pEJ2sm9LRsvY2jgoQ=="
+      }
     }
   },
   "time": {
@@ -1002,7 +1026,8 @@
     "0.84.0": "2026-11-27T21:02:35.824Z",
     "0.90.0": "2026-12-01T19:45:43.800Z",
     "0.92.0": "2026-12-01T22:15:25.300Z",
+    "0.92.1": "2026-12-02T01:45:41.842Z",
     "created": "2026-08-28T17:13:41.722Z",
-    "modified": "2026-12-01T22:15:25.300Z"
+    "modified": "2026-12-02T01:45:41.842Z"
   }
 }
